@@ -1,2 +1,3 @@
 # PLANTINTAIJAY
 PLANT INTELLIGENCE FOR ARCHITECTURE AI 
+See [RESULTS_V2.md](RESULTS_V2.md) for the 5-seed rollout and GRU comparison.
